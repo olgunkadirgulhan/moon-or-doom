@@ -2184,6 +2184,23 @@
       "privacy": "public",
       "title": "Chart School: What is RSI? — NIGHT example 📚",
       "date": "2026-11-28 13:55"
+    },
+    {
+      "id": "crypto_2026-11-29_1354_gainer",
+      "coin": "sentient",
+      "symbol": "SENT",
+      "price": 0.02580461,
+      "change_24h_pct": 5.5,
+      "kind": "gainer",
+      "format": "skit",
+      "concept": null,
+      "hook": "reaction",
+      "punch": "reality_check",
+      "script": "gemini",
+      "video_id": "klf9mSHG3lA",
+      "privacy": "public",
+      "title": "SENT just ran +5.5%. Chart Charlie checks the levels 📈",
+      "date": "2026-11-29 14:00"
     }
   ]
 }
