@@ -2201,6 +2201,23 @@
       "privacy": "public",
       "title": "SENT just ran +5.5%. Chart Charlie checks the levels 📈",
       "date": "2026-11-29 14:00"
+    },
+    {
+      "id": "crypto_2026-11-30_1354_gainer",
+      "coin": "just",
+      "symbol": "JST",
+      "price": 0.160685,
+      "change_24h_pct": 8.6,
+      "kind": "gainer",
+      "format": "what_is",
+      "concept": null,
+      "hook": "question",
+      "punch": "role_reversal",
+      "script": "gemini",
+      "video_id": "-o_FEpIbVRM",
+      "privacy": "public",
+      "title": "JUST pumped +8.6%. Moon Max has questions 🤔",
+      "date": "2026-11-30 13:55"
     }
   ]
 }
