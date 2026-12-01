@@ -2218,6 +2218,23 @@
       "privacy": "public",
       "title": "JUST pumped +8.6%. Moon Max has questions 🤔",
       "date": "2026-11-30 13:55"
+    },
+    {
+      "id": "crypto_2026-12-01_1357_gainer",
+      "coin": "official-trump",
+      "symbol": "TRUMP",
+      "price": 0.828791,
+      "change_24h_pct": 18.1,
+      "kind": "gainer",
+      "format": "levels",
+      "concept": null,
+      "hook": "reaction",
+      "punch": "reality_check",
+      "script": "gemini",
+      "video_id": "akN-sbhOjhY",
+      "privacy": "public",
+      "title": "Official Trump pumped +18.1%. Moon Max has questions 🤔",
+      "date": "2026-12-01 14:00"
     }
   ]
 }
