@@ -2235,6 +2235,23 @@
       "privacy": "public",
       "title": "Official Trump pumped +18.1%. Moon Max has questions 🤔",
       "date": "2026-12-01 14:00"
+    },
+    {
+      "id": "crypto_2026-12-02_1354_gainer",
+      "coin": "quant-network",
+      "symbol": "QNT",
+      "price": 150.56,
+      "change_24h_pct": 4.7,
+      "kind": "gainer",
+      "format": "skit",
+      "concept": null,
+      "hook": "bold_claim",
+      "punch": "callback",
+      "script": "gemini",
+      "video_id": "wz_7pDgz_Fo",
+      "privacy": "public",
+      "title": "QNT +4.7% today and Moon Max is NOT okay 🚀",
+      "date": "2026-12-02 13:56"
     }
   ]
 }
