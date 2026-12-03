@@ -2252,6 +2252,23 @@
       "privacy": "public",
       "title": "QNT +4.7% today and Moon Max is NOT okay 🚀",
       "date": "2026-12-02 13:56"
+    },
+    {
+      "id": "crypto_2026-12-03_1454_gainer",
+      "coin": "starknet",
+      "symbol": "STRK",
+      "price": 0.0376204,
+      "change_24h_pct": 42.3,
+      "kind": "gainer",
+      "format": "school",
+      "concept": "volume",
+      "hook": "question",
+      "punch": "role_reversal",
+      "script": "gemini",
+      "video_id": "PKCJGSJcP9E",
+      "privacy": "public",
+      "title": "Starknet pumped +42.3%. Moon Max has questions 🤔",
+      "date": "2026-12-03 15:01"
     }
   ]
 }
