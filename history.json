@@ -2286,6 +2286,23 @@
       "privacy": "public",
       "title": "ZEC key levels: resistance $960.00, support $903.48 📊",
       "date": "2026-12-04 13:57"
+    },
+    {
+      "id": "crypto_2026-12-04_1954_gainer",
+      "coin": "venice-token",
+      "symbol": "VVV",
+      "price": 23.21,
+      "change_24h_pct": 6.4,
+      "kind": "gainer",
+      "format": "what_is",
+      "concept": null,
+      "hook": "question",
+      "punch": "reality_check",
+      "script": "gemini",
+      "video_id": "pUptX9gV9ZU",
+      "privacy": "public",
+      "title": "Venice Token (VVV) +6.4% today — what even is it? 🤔",
+      "date": "2026-12-04 19:55"
     }
   ]
 }
