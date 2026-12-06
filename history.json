@@ -2320,6 +2320,23 @@
       "privacy": "public",
       "title": "Algorand pumped +0.9%. Moon Max has questions 🤔",
       "date": "2026-12-05 13:56"
+    },
+    {
+      "id": "crypto_2026-12-06_1454_gainer",
+      "coin": "ecash",
+      "symbol": "XEC",
+      "price": 5.48e-06,
+      "change_24h_pct": 37.9,
+      "kind": "gainer",
+      "format": "school",
+      "concept": "candles",
+      "hook": "bold_claim",
+      "punch": "reality_check",
+      "script": "gemini",
+      "video_id": "N7fofTKBdyo",
+      "privacy": "public",
+      "title": "Moon Max lost it when XEC went +37.9% 😭",
+      "date": "2026-12-06 15:00"
     }
   ]
 }
