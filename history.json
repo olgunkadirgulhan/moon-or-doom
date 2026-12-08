@@ -2354,6 +2354,23 @@
       "privacy": "public",
       "title": "Bitcoin Cash pumped +5.9%. Moon Max has questions 🤔",
       "date": "2026-12-07 13:58"
+    },
+    {
+      "id": "crypto_2026-12-08_1354_gainer",
+      "coin": "aave",
+      "symbol": "AAVE",
+      "price": 92.48,
+      "change_24h_pct": 10.2,
+      "kind": "gainer",
+      "format": "skit",
+      "concept": null,
+      "hook": "bold_claim",
+      "punch": "callback",
+      "script": "template",
+      "video_id": "sQCysLUcJwU",
+      "privacy": "public",
+      "title": "Moon Max vs Bear Betty: AAVE +10.2% 🥊",
+      "date": "2026-12-08 13:56"
     }
   ]
 }
