@@ -2371,6 +2371,23 @@
       "privacy": "public",
       "title": "Moon Max vs Bear Betty: AAVE +10.2% 🥊",
       "date": "2026-12-08 13:56"
+    },
+    {
+      "id": "crypto_2026-12-09_1354_gainer",
+      "coin": "ethena",
+      "symbol": "ENA",
+      "price": 0.104228,
+      "change_24h_pct": 10.8,
+      "kind": "gainer",
+      "format": "school",
+      "concept": "trend",
+      "hook": "reaction",
+      "punch": "role_reversal",
+      "script": "gemini",
+      "video_id": "Eq-NyiGaTRs",
+      "privacy": "public",
+      "title": "ENA +10.8% in 24h: where's the next wall? 🧱",
+      "date": "2026-12-09 13:55"
     }
   ]
 }
