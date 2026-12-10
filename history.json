@@ -2388,6 +2388,23 @@
       "privacy": "public",
       "title": "ENA +10.8% in 24h: where's the next wall? 🧱",
       "date": "2026-12-09 13:55"
+    },
+    {
+      "id": "crypto_2026-12-10_1354_gainer",
+      "coin": "kite-2",
+      "symbol": "KITE",
+      "price": 0.116214,
+      "change_24h_pct": 13.3,
+      "kind": "gainer",
+      "format": "what_is",
+      "concept": null,
+      "hook": "question",
+      "punch": "reality_check",
+      "script": "gemini",
+      "video_id": "guQzbPUA1mA",
+      "privacy": "public",
+      "title": "What is Kite? KITE is today's top gainer (+13.3%) 🤔",
+      "date": "2026-12-10 13:55"
     }
   ]
 }
