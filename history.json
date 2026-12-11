@@ -2422,6 +2422,23 @@
       "privacy": "public",
       "title": "GRASS just ran +14.4%. Chart Charlie checks the levels 📈",
       "date": "2026-12-11 13:56"
+    },
+    {
+      "id": "crypto_2026-12-11_1954_gainer",
+      "coin": "litecoin",
+      "symbol": "LTC",
+      "price": 39.54,
+      "change_24h_pct": 9.8,
+      "kind": "gainer",
+      "format": "levels",
+      "concept": null,
+      "hook": "bold_claim",
+      "punch": "role_reversal",
+      "script": "gemini",
+      "video_id": "-Q7Und1-Kxg",
+      "privacy": "public",
+      "title": "Litecoin pumped +9.8%. Moon Max has questions 🤔",
+      "date": "2026-12-11 19:56"
     }
   ]
 }
