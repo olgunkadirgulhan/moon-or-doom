@@ -2456,6 +2456,23 @@
       "privacy": "public",
       "title": "Plasma (XPL) +6.1% today — what even is it? 🤔",
       "date": "2026-12-12 13:55"
+    },
+    {
+      "id": "crypto_2026-12-13_1354_gainer",
+      "coin": "pons",
+      "symbol": "PONS",
+      "price": 0.150322,
+      "change_24h_pct": 12.1,
+      "kind": "gainer",
+      "format": "skit",
+      "concept": null,
+      "hook": "question",
+      "punch": "reality_check",
+      "script": "gemini",
+      "video_id": "tIgQKFyJRXo",
+      "privacy": "public",
+      "title": "When PONS pumps 12.1% in a day 😂",
+      "date": "2026-12-13 13:56"
     }
   ]
 }
