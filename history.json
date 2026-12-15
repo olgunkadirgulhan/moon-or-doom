@@ -2490,6 +2490,23 @@
       "privacy": "public",
       "title": "Chart School: What is RSI? — MON example 📚",
       "date": "2026-12-14 14:01"
+    },
+    {
+      "id": "crypto_2026-12-15_1354_gainer",
+      "coin": "starknet",
+      "symbol": "STRK",
+      "price": 0.04412989,
+      "change_24h_pct": 14.5,
+      "kind": "gainer",
+      "format": "what_is",
+      "concept": null,
+      "hook": "question",
+      "punch": "reality_check",
+      "script": "gemini",
+      "video_id": "4a9WnuK_P30",
+      "privacy": "public",
+      "title": "What is Starknet? STRK is one of today's top gainers (+14.5%) 🤔",
+      "date": "2026-12-15 13:55"
     }
   ]
 }
