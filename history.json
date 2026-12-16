@@ -2507,6 +2507,23 @@
       "privacy": "public",
       "title": "What is Starknet? STRK is one of today's top gainers (+14.5%) 🤔",
       "date": "2026-12-15 13:55"
+    },
+    {
+      "id": "crypto_2026-12-16_1354_gainer",
+      "coin": "conflux-token",
+      "symbol": "CFX",
+      "price": 0.03257799,
+      "change_24h_pct": 14.6,
+      "kind": "gainer",
+      "format": "skit",
+      "concept": null,
+      "hook": "reaction",
+      "punch": "role_reversal",
+      "script": "gemini",
+      "video_id": "KpSrvsVoMeY",
+      "privacy": "public",
+      "title": "Conflux pumped +14.6%. Moon Max has questions 🤔",
+      "date": "2026-12-16 13:58"
     }
   ]
 }
