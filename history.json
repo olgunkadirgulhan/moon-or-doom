@@ -2524,6 +2524,23 @@
       "privacy": "public",
       "title": "Conflux pumped +14.6%. Moon Max has questions 🤔",
       "date": "2026-12-16 13:58"
+    },
+    {
+      "id": "crypto_2026-12-17_1354_gainer",
+      "coin": "lighter",
+      "symbol": "LIT",
+      "price": 2.47,
+      "change_24h_pct": 15.4,
+      "kind": "gainer",
+      "format": "school",
+      "concept": "volume",
+      "hook": "bold_claim",
+      "punch": "reality_check",
+      "script": "template",
+      "video_id": "L0CsNbZz_sI",
+      "privacy": "public",
+      "title": "Lighter pumped +15.4%. Moon Max has questions 🤔",
+      "date": "2026-12-17 14:01"
     }
   ]
 }
