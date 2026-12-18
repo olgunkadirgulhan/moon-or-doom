@@ -2541,6 +2541,23 @@
       "privacy": "public",
       "title": "Lighter pumped +15.4%. Moon Max has questions 🤔",
       "date": "2026-12-17 14:01"
+    },
+    {
+      "id": "crypto_2026-12-18_1354_gainer",
+      "coin": "monad",
+      "symbol": "MON",
+      "price": 0.00810025,
+      "change_24h_pct": 9.8,
+      "kind": "gainer",
+      "format": "what_is",
+      "concept": null,
+      "hook": "reaction",
+      "punch": "role_reversal",
+      "script": "gemini",
+      "video_id": "K0zU9evP5c0",
+      "privacy": "public",
+      "title": "Moon Max lost it when MON went +9.8% 😭",
+      "date": "2026-12-18 13:55"
     }
   ]
 }
