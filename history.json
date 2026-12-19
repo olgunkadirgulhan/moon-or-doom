@@ -2575,6 +2575,23 @@
       "privacy": "public",
       "title": "Moon Max vs STX +11.1% 😂",
       "date": "2026-12-18 20:57"
+    },
+    {
+      "id": "crypto_2026-12-19_1354_gainer",
+      "coin": "virtual-protocol",
+      "symbol": "VIRTUAL",
+      "price": 0.317634,
+      "change_24h_pct": 18.2,
+      "kind": "gainer",
+      "format": "levels",
+      "concept": null,
+      "hook": "reaction",
+      "punch": "reality_check",
+      "script": "gemini",
+      "video_id": "vUq-3mW-noY",
+      "privacy": "public",
+      "title": "Virtuals Protocol pumped +18.2%. Moon Max has questions 🤔",
+      "date": "2026-12-19 14:00"
     }
   ]
 }
