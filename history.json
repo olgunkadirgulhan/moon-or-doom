@@ -2592,6 +2592,23 @@
       "privacy": "public",
       "title": "Virtuals Protocol pumped +18.2%. Moon Max has questions 🤔",
       "date": "2026-12-19 14:00"
+    },
+    {
+      "id": "crypto_2026-12-20_1354_gainer",
+      "coin": "pons",
+      "symbol": "PONS",
+      "price": 0.167438,
+      "change_24h_pct": 10.4,
+      "kind": "gainer",
+      "format": "school",
+      "concept": "sr",
+      "hook": "question",
+      "punch": "role_reversal",
+      "script": "gemini",
+      "video_id": "8ljxm9R4YAo",
+      "privacy": "public",
+      "title": "Support & resistance explained Explained with PONS (+10.4% today) 📚",
+      "date": "2026-12-20 13:55"
     }
   ]
 }
