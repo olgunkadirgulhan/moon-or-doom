@@ -2609,6 +2609,23 @@
       "privacy": "public",
       "title": "Support & resistance explained Explained with PONS (+10.4% today) 📚",
       "date": "2026-12-20 13:55"
+    },
+    {
+      "id": "crypto_2026-12-21_1354_gainer",
+      "coin": "just",
+      "symbol": "JST",
+      "price": 0.160424,
+      "change_24h_pct": 0.7,
+      "kind": "gainer",
+      "format": "skit",
+      "concept": null,
+      "hook": "reaction",
+      "punch": "callback",
+      "script": "gemini",
+      "video_id": "sQskHSIn5jc",
+      "privacy": "public",
+      "title": "Moon Max vs Bear Betty: JST +0.7% 🥊",
+      "date": "2026-12-21 13:56"
     }
   ]
 }
