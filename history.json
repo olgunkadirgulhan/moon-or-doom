@@ -2626,6 +2626,23 @@
       "privacy": "public",
       "title": "Moon Max vs Bear Betty: JST +0.7% 🥊",
       "date": "2026-12-21 13:56"
+    },
+    {
+      "id": "crypto_2026-12-22_1354_gainer",
+      "coin": "worldcoin-wld",
+      "symbol": "WLD",
+      "price": 0.244932,
+      "change_24h_pct": 5.4,
+      "kind": "gainer",
+      "format": "what_is",
+      "concept": null,
+      "hook": "bold_claim",
+      "punch": "reality_check",
+      "script": "gemini",
+      "video_id": "sf6DLQljrI4",
+      "privacy": "public",
+      "title": "WLD +5.4% in 24h: where's the next wall? 🧱",
+      "date": "2026-12-22 13:57"
     }
   ]
 }
