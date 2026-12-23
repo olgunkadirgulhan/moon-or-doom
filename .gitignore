@@ -6,3 +6,4 @@ secrets*.env
 .env
 ornek_*.mp4
 social/
+node_modules/

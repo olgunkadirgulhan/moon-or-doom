@@ -173,7 +173,9 @@ def produce_short(kind, hist, vid, args, exclude=(), avoid_formats=()):
             f"{'/' + L['chart_action'] if L['chart_action'] != 'none' else ''}] {L['display']}")
     video = {'id': vid, 'layout': 'short', 'coins': {'a': data}, 'cast': ['charlie', data['sidekick']],
              'lines': sc['lines'], 'mood': data['mood']}
-    mp4, dur, _ = render.render(video, out, preview_png=out / 'thumb.png')
+    from studio3d import show
+    mp4 = show.render(video, out, render, len(hist) if hasattr(hist, '__len__') else 0, preview_png=out / 'thumb.png'); dur = 0.0
+    if not mp4: mp4, dur, _ = render.render(video, out, preview_png=out / 'thumb.png')
     log(f'rendered {mp4} ({dur:.1f}s, script: {sc["source"]})')
     return data, sc, mp4
 

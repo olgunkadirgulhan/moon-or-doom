@@ -65,12 +65,14 @@ jobs:
   make:
     needs: guard
     if: always() && ((github.event_name != 'schedule' && !inputs.auto) || needs.guard.outputs.go == '1')
-    runs-on: ubuntu-24.04
-    timeout-minutes: 90
+    runs-on: ubuntu-24.04   # 3D: software GPU, about 1 minute of work per second of video
+    timeout-minutes: 200
     env:
       PYTHONUTF8: "1"
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.ref_name }}
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
@@ -88,8 +90,15 @@ jobs:
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.auto }}" != "true" ]; then echo "m=${{ inputs.mode }}" >> $GITHUB_OUTPUT
           else echo "m=${{ needs.guard.outputs.mode }}" >> $GITHUB_OUTPUT; fi
+      - if: vars.ENGINE3D && vars.ENGINE3D != 'off'
+        run: npm i --no-save --no-audit --no-fund playwright@1.56   # 3D engine runs in the preinstalled Chrome
       - name: Run pipeline
         env:
+          ENGINE3D: ${{ vars.ENGINE3D }}
+          ENGINE3D_FROM: ${{ vars.ENGINE3D_FROM }}
+          FS_EMAIL: ${{ secrets.FS_EMAIL }}
+          FS_PW: ${{ secrets.FS_PW }}
+          KALITE: "1080,1,24"
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           COINGECKO_API_KEY: ${{ secrets.COINGECKO_API_KEY }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
