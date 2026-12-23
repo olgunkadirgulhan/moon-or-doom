@@ -21,7 +21,7 @@ def render(video, out, R, n=0, preview_png=None):
     try:
         d = video['coins']['a']; ep = core.Ep(Path(out) / 'ep', 'en', 'epik' if video['mood'] != 'bullish' else 'dans'); Lo = R.LAYOUTS['short']; x, y, w, h = Lo['panel']; rect = (x, y, w, min(h, int(w * .76)))
         ch = R.Chart(d, rect); logo = R.logo_surface(d, 300); started, pics = {}, {}; pl = 'sehir' if video['mood'] == 'bullish' else 'gece'; L = video['lines']; last = None
-        chg = d.get('change_24h_pct') or 0; tag = core.banner(f"{d.get('symbol', '').upper()} {'+' if chg >= 0 else ''}{chg:.1f}% TODAY", '#19c37d' if chg >= 0 else '#ff4d4f', '#ffffff', 760, 84)
+        chg = d.get('change_24h_pct') or 0; tag = core.banner(f"{(d.get('coin') or {}).get('symbol', '').upper()} {'+' if chg >= 0 else ''}{chg:.1f}% TODAY", '#19c37d' if chg >= 0 else '#ff4d4f', '#ffffff', 760, 84)
         for i, l in enumerate(L):
             me = CAST[l['char']]; other = next((CAST[c] for c in video['cast'] if c != l['char']), -1); sc = l['scene']; g = (sc, l.get('board'))
             if l.get('chart_action', 'none') != 'none': started[l['chart_action']] = 0.0

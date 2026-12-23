@@ -154,7 +154,11 @@ class Chart:
         if p > 0.75:
             a = min(1, (p - 0.75) / 0.25)
             text = f'{tag} {words.price_text(price)}'
-            label(ctx, text, self.px1 + 12, y if label_y is None else label_y, (1, 1, 1), color, 34 if len(text) <= 10 else max(22, 34 - 3 * (len(text) - 10)),
+            size = 34      # shrink until the box fits the space right of the plot (fonts differ per machine)
+            ctx.select_font_face('Sans', cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); ctx.set_font_size(size)
+            while size > 18 and ctx.text_extents(text).x_advance + 26 > 204:
+                size -= 1; ctx.set_font_size(size)
+            label(ctx, text, self.px1 + 12, y if label_y is None else label_y, (1, 1, 1), color, size,
                   scale=(0.6 + 0.4 * ease(a)) * (1 + 0.08 * pulse))
 
     def arrow(self, ctx, target, p, color):
