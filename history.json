@@ -2643,6 +2643,23 @@
       "privacy": "public",
       "title": "WLD +5.4% in 24h: where's the next wall? 🧱",
       "date": "2026-12-22 13:57"
+    },
+    {
+      "id": "crypto_2026-12-23_1354_gainer",
+      "coin": "zcash",
+      "symbol": "ZEC",
+      "price": 714.86,
+      "change_24h_pct": 18.0,
+      "kind": "gainer",
+      "format": "school",
+      "concept": "candles",
+      "hook": "reaction",
+      "punch": "callback",
+      "script": "gemini",
+      "video_id": "sMqj7WFBsMs",
+      "privacy": "public",
+      "title": "Zcash pumped +18.0%. Moon Max has questions 🤔",
+      "date": "2026-12-23 13:59"
     }
   ]
 }
