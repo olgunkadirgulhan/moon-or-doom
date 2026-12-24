@@ -2660,6 +2660,23 @@
       "privacy": "public",
       "title": "Zcash pumped +18.0%. Moon Max has questions 🤔",
       "date": "2026-12-23 13:59"
+    },
+    {
+      "id": "crypto_2026-12-24_1408_gainer",
+      "coin": "pump-fun",
+      "symbol": "PUMP",
+      "price": 0.00298255,
+      "change_24h_pct": 16.3,
+      "kind": "gainer",
+      "format": "skit",
+      "concept": null,
+      "hook": "question",
+      "punch": "role_reversal",
+      "script": "gemini",
+      "video_id": "3h2wiKDvvM4",
+      "privacy": "public",
+      "title": "PUMP just ran +16.3%. Chart Charlie checks the levels 📈",
+      "date": "2026-12-24 18:02"
     }
   ]
 }
