@@ -2677,6 +2677,23 @@
       "privacy": "public",
       "title": "PUMP just ran +16.3%. Chart Charlie checks the levels 📈",
       "date": "2026-12-24 18:02"
+    },
+    {
+      "id": "crypto_2026-12-25_1354_gainer",
+      "coin": "basic-attention-token",
+      "symbol": "BAT",
+      "price": 0.068464,
+      "change_24h_pct": 7.4,
+      "kind": "gainer",
+      "format": "what_is",
+      "concept": null,
+      "hook": "bold_claim",
+      "punch": "reality_check",
+      "script": "gemini",
+      "video_id": "XmvcfnXCub0",
+      "privacy": "public",
+      "title": "What is Basic Attention? BAT is one of today's top gainers (+7.4%) 🤔",
+      "date": "2026-12-25 13:56"
     }
   ]
 }
