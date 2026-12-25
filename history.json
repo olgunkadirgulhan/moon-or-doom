@@ -2694,6 +2694,23 @@
       "privacy": "public",
       "title": "What is Basic Attention? BAT is one of today's top gainers (+7.4%) 🤔",
       "date": "2026-12-25 13:56"
+    },
+    {
+      "id": "crypto_2026-12-25_1930_gainer",
+      "coin": "zcash",
+      "symbol": "ZEC",
+      "price": 801.58,
+      "change_24h_pct": 6.2,
+      "kind": "gainer",
+      "format": "levels",
+      "concept": null,
+      "hook": "reaction",
+      "punch": "callback",
+      "script": "gemini",
+      "video_id": "9ECSx4z1Qis",
+      "privacy": "public",
+      "title": "ZEC +6.2% today and Moon Max is NOT okay 🚀",
+      "date": "2026-12-25 23:22"
     }
   ]
 }
