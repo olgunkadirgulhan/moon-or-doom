@@ -2711,6 +2711,23 @@
       "privacy": "public",
       "title": "ZEC +6.2% today and Moon Max is NOT okay 🚀",
       "date": "2026-12-25 23:22"
+    },
+    {
+      "id": "crypto_2026-12-26_1354_gainer",
+      "coin": "canton-network",
+      "symbol": "CC",
+      "price": 0.090628,
+      "change_24h_pct": 7.4,
+      "kind": "gainer",
+      "format": "school",
+      "concept": "rsi",
+      "hook": "question",
+      "punch": "reality_check",
+      "script": "gemini",
+      "video_id": "6jlBo_A_pDE",
+      "privacy": "public",
+      "title": "What is RSI? Explained with CC (+7.4% today) 📚",
+      "date": "2026-12-26 18:42"
     }
   ]
 }
