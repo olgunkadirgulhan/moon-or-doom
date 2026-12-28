@@ -2745,6 +2745,23 @@
       "privacy": "public",
       "title": "Bittensor pumped +4.5%. Moon Max has questions 🤔",
       "date": "2026-12-27 18:06"
+    },
+    {
+      "id": "crypto_2026-12-28_1354_gainer",
+      "coin": "okb",
+      "symbol": "OKB",
+      "price": 85.85,
+      "change_24h_pct": 2.7,
+      "kind": "gainer",
+      "format": "levels",
+      "concept": null,
+      "hook": "bold_claim",
+      "punch": "reality_check",
+      "script": "gemini",
+      "video_id": "6VbHEFKnnx8",
+      "privacy": "public",
+      "title": "OKB key levels: resistance $88.11, support $84.88 📊",
+      "date": "2026-12-28 17:25"
     }
   ]
 }
