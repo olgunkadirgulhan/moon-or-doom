@@ -2762,6 +2762,23 @@
       "privacy": "public",
       "title": "OKB key levels: resistance $88.11, support $84.88 📊",
       "date": "2026-12-28 17:25"
+    },
+    {
+      "id": "crypto_2026-12-29_1925_gainer",
+      "coin": "grass",
+      "symbol": "GRASS",
+      "price": 0.335086,
+      "change_24h_pct": 14.5,
+      "kind": "gainer",
+      "format": "school",
+      "concept": "trend",
+      "hook": "reaction",
+      "punch": "role_reversal",
+      "script": "gemini",
+      "video_id": "AhEynl9L1YQ",
+      "privacy": "public",
+      "title": "Moon Max lost it when GRASS went +14.5% 😭",
+      "date": "2026-12-30 00:11"
     }
   ]
 }
