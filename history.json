@@ -2779,6 +2779,23 @@
       "privacy": "public",
       "title": "Moon Max lost it when GRASS went +14.5% 😭",
       "date": "2026-12-30 00:11"
+    },
+    {
+      "id": "crypto_2026-12-31_1924_gainer",
+      "coin": "zcash",
+      "symbol": "ZEC",
+      "price": 1032.45,
+      "change_24h_pct": 9.8,
+      "kind": "gainer",
+      "format": "skit",
+      "concept": null,
+      "hook": "bold_claim",
+      "punch": "callback",
+      "script": "gemini",
+      "video_id": "2uXv5JUa2qI",
+      "privacy": "public",
+      "title": "Moon Max vs ZEC +9.8% 😂",
+      "date": "2026-12-31 19:27"
     }
   ]
 }
