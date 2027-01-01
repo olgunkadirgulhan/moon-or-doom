@@ -2796,6 +2796,23 @@
       "privacy": "public",
       "title": "Moon Max vs ZEC +9.8% 😂",
       "date": "2026-12-31 19:27"
+    },
+    {
+      "id": "crypto_2027-01-01_1354_gainer",
+      "coin": "instadapp",
+      "symbol": "FLUID",
+      "price": 1.52,
+      "change_24h_pct": 13.5,
+      "kind": "gainer",
+      "format": "what_is",
+      "concept": null,
+      "hook": "question",
+      "punch": "role_reversal",
+      "script": "gemini",
+      "video_id": "7dS6xcGNyOw",
+      "privacy": "public",
+      "title": "Fluid pumped +13.5%. Moon Max has questions 🤔",
+      "date": "2027-01-01 14:02"
     }
   ]
 }
